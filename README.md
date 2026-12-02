@@ -2,30 +2,32 @@
 
 Public compiled releases maintained by **RyogaTwo**. This repository contains downloads, checksums, rules, and usage notes.
 
-## Version 4.1.1
+## Version 4.1.2
+
+Includes the BP03/BP04 trigger-order, attached Item, Event retirement, Present ability and AI draw-safety fixes. The four-hour audit completed 245,880 automated matches (171,480 on the final engine) with zero match-integrity failures. Release tests passed 1,049 checks plus 13 R36S UI tests. Four publisher-wording questions remain documented in RULES.md.
 
 | Platform | Download | Checksum |
 | --- | --- | --- |
-| macOS Universal — app ZIP | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-macOS-Universal.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-macOS-Universal.zip.sha256.txt) |
-| macOS Universal — DMG installer | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-macOS-Universal.dmg) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-macOS-Universal.dmg.sha256.txt) |
-| Windows x64 — portable ZIP | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-Windows-x64.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-4.1.1-Windows-x64.zip.sha256.txt) |
-| Windows x64 — installer | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-Setup-4.1.1-x64.exe) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.1/MLP-Card-Game-Offline-Setup-4.1.1-x64.exe.sha256.txt) |
+| macOS Universal — app ZIP | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-macOS-Universal.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-macOS-Universal.zip.sha256.txt) |
+| macOS Universal — DMG installer | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-macOS-Universal.dmg) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-macOS-Universal.dmg.sha256.txt) |
+| Windows x64 — portable ZIP | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-Windows-x64.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-4.1.2-Windows-x64.zip.sha256.txt) |
+| Windows x64 — installer | [Download](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-Setup-4.1.2-x64.exe) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/v4.1.2/MLP-Card-Game-Offline-Setup-4.1.2-x64.exe.sha256.txt) |
 
 Mac app and DMG are Developer ID signed, Apple notarized, and stapled. Both the Windows installer and game EXE have verified timestamped signatures. Extract the entire Windows ZIP before running it; in Parallels, use a local Windows C: folder. Legacy package filenames retain “Offline” for upgrade compatibility; the app title is **MLP Card Game**.
 
-Both LAN players must use **4.1.1**. Online Play supports website and compatible desktop players at [mlpccg.anilink.org](https://mlpccg.anilink.org/).
+Both LAN players must use **4.1.2**. Online Play supports website and compatible desktop players at [mlpccg.anilink.org](https://mlpccg.anilink.org/).
 
-[Release notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/v4.1.1) · [All releases](https://github.com/ryogatwo/mlp-card-game-releases/releases) · [Rules reference](RULES.md)
+[Release notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/v4.1.2) · [All releases](https://github.com/ryogatwo/mlp-card-game-releases/releases) · [Rules reference](RULES.md)
 
-## R36S handheld — Prototype 0.1.15
+## R36S handheld — Prototype 0.1.16
 
 A separate handheld edition for **R36S RK3326, V12 Panel 0, running dArkOSRE-R36 10032026-r6**, with a 640×480 display. Other firmware and hardware variants are untested. R36S versions and release tags are independent of the Windows and macOS versions.
 
 | Package | Download | Checksum |
 | --- | --- | --- |
-| R36S — ready-to-install ZIP | [Download R36S 0.1.15](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.15/MLP-Card-Game-R36S-Prototype-0.1.15.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.15/MLP-Card-Game-R36S-Prototype-0.1.15.zip.sha256.txt) |
+| R36S — ready-to-install ZIP | [Download R36S 0.1.16](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.16/MLP-Card-Game-R36S-Prototype-0.1.16.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.16/MLP-Card-Game-R36S-Prototype-0.1.16.zip.sha256.txt) |
 
-[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.15). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
+[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.16). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
 
 ### Install on the R36S
 
@@ -50,7 +52,7 @@ The ZIP includes the game runtime, artwork and illustrated rules. No internet co
 
 Before replacing files, back up **ports/mlp-r36s/userdata/** to your computer. Extract the new version into the same **ports** folder and overwrite the application files while preserving **userdata**. If your computer replaces whole folders instead of merging them, restore that backed-up **userdata** folder afterward.
 
-This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.15 reads saves from earlier R36S prototypes. Safely eject the SD card after updating.
+This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.16 requires a new match after upgrading from 0.1.15 or earlier because the rules and AI changed. Custom decks, drafts and calibration are preserved. An attempted incompatible resume does not modify the saved file. Safely eject the SD card after updating.
 
 ### Handheld features and controls
 
@@ -71,7 +73,7 @@ This folder contains your match (`match.json`), custom decks and drafts (`decks.
 
 Use the **D-pad** to navigate, **A** to select, **B** for Hand from Actions or to go back elsewhere, **X** to inspect, and **Start** for the menu. Choose **Start → View both tables**, or cycle **Actions → Hand → Retirement discard pile → Log → Table** with **L/R**. During a match, **L/R** switches views and **Y** pauses/resumes AI. Deck creator and the illustrated guide show their own controls on screen.
 
-This remains a prototype. Version 0.1.15 was installed via USB OTG and all 739 packaged files were readback-verified on the handheld, preserving saved decks, match and calibration. All 13 UI tests passed for this startup-layout update. The preceding 0.1.14 update passed all 29 host tests, including 78 complete match simulations and read-only browsing of every built-in deck and card section. Calibration and gameplay were confirmed on 0.1.1; physical confirmation of the latest startup layout is pending.
+This remains a prototype. Version 0.1.16 includes the audited BP03/BP04 rules and AI fixes plus safe saved-match compatibility checks. The frozen engine matches desktop 4.1.2. Its ZIP passed integrity and source-hash verification, and all 13 UI tests passed. Physical installation and testing of this release on the handheld remain pending. The last installed handheld version was 0.1.15.
 
 ## About the game
 
@@ -90,7 +92,7 @@ The project has two deliberately separate play surfaces:
 
 This split is necessary because Card Game Simulator's public custom-game format defines cards, decks, zones, boards, and setup, but exposes no rules-scripting or bot API. The companion uses the same card/deck database and performs automated turns without changing or automating Steam itself.
 
-## Desktop connection status · 4.1.1
+## Desktop connection status · 4.1.2
 
 The app window is titled **MLP Card Game**. The bottom bar shows separate green/red indicators for **Local LAN ready** and **Server online** (mlpccg.anilink.org). LAN checks the local adapter, listener and discovery service; it does not guarantee that another computer's firewall allows a connection. Online status checks the multiplayer API every 30 seconds without creating a player session or consuming any of the four seats allowed per IP. A protocol mismatch, timeout or server outage turns its indicator red. Solo play remains usable during an outage.
 
@@ -112,11 +114,11 @@ Adds 140 functional BP03 cards, 50 alternate prints, individual Story backs, Tre
 
 ## Standalone Mac app
 
-Double-click **MLP Card Game Offline.app** for the self-contained macOS version. Version 4.1.1 is a native SwiftUI/WebKit application with its own Swift local server, 704 English card entries, alternate art, official card backs, updated rules, illustrated guide, offline community wiki, 26 decks, animated AI playback, LAN play, and Card Game Simulator module bundled inside. It does not require Node, a Terminal window, an external web browser, or an internet connection for solo or LAN play. Online Play requires internet access.
+Double-click **MLP Card Game Offline.app** for the self-contained macOS version. Version 4.1.2 is a native SwiftUI/WebKit application with its own Swift local server, 704 English card entries, alternate art, official card backs, updated rules, illustrated guide, offline community wiki, 26 decks, animated AI playback, LAN play, and Card Game Simulator module bundled inside. It does not require Node, a Terminal window, an external web browser, or an internet connection for solo or LAN play. Online Play requires internet access.
 
 The play screen shows one action at a time, including payments, card movement, abilities, Contact and promotion. Computer opponents proceed automatically; use **Pause AI**, playback speed, **Reduce motion**, or **Finish animation** to control the presentation. See 1.8.4 release notes (bundled with the app).
 
-Version 4.1.1 retains the audited card-effect, partial-resolution, Plan-card conservation, reveal-timing and immediate-win fixes from 2.0.1. LAN matches require the same installed version, including 4.1.1 on both computers. Lobby chat, deck locking, and previous playfield improvements remain available.
+Version 4.1.2 retains the audited card-effect, partial-resolution, Plan-card conservation, reveal-timing and immediate-win fixes from 2.0.1. LAN matches require the same installed version, including 4.1.2 on both computers. Lobby chat, deck locking, and previous playfield improvements remain available.
 
 The app is a Universal 2 build for both Apple Silicon and Intel Macs and requires macOS 13 or newer.
 
