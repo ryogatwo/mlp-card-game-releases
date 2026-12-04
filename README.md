@@ -19,15 +19,15 @@ Both LAN players must use **4.1.2**. Online Play supports website and compatible
 
 [Release notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/v4.1.2) · [All releases](https://github.com/ryogatwo/mlp-card-game-releases/releases) · [Rules reference](RULES.md)
 
-## R36S handheld — Prototype 0.1.16
+## R36S handheld — Prototype 0.1.17
 
 A separate handheld edition for **R36S RK3326, V12 Panel 0, running dArkOSRE-R36 10032026-r6**, with a 640×480 display. Other firmware and hardware variants are untested. R36S versions and release tags are independent of the Windows and macOS versions.
 
 | Package | Download | Checksum |
 | --- | --- | --- |
-| R36S — ready-to-install ZIP | [Download R36S 0.1.16](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.16/MLP-Card-Game-R36S-Prototype-0.1.16.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.16/MLP-Card-Game-R36S-Prototype-0.1.16.zip.sha256.txt) |
+| R36S — ready-to-install ZIP | [Download R36S 0.1.17](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.17/MLP-Card-Game-R36S-Prototype-0.1.17.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.17/MLP-Card-Game-R36S-Prototype-0.1.17.zip.sha256.txt) |
 
-[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.16). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
+[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.17). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
 
 ### Install on the R36S
 
@@ -52,7 +52,7 @@ The ZIP includes the game runtime, artwork and illustrated rules. No internet co
 
 Before replacing files, back up **ports/mlp-r36s/userdata/** to your computer. Extract the new version into the same **ports** folder and overwrite the application files while preserving **userdata**. If your computer replaces whole folders instead of merging them, restore that backed-up **userdata** folder afterward.
 
-This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.16 requires a new match after upgrading from 0.1.15 or earlier because the rules and AI changed. Custom decks, drafts and calibration are preserved. An attempted incompatible resume does not modify the saved file. Safely eject the SD card after updating.
+This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.17 preserves 0.1.16 matches. Upgrading from 0.1.15 or earlier requires a new match because the rules and AI changed. Custom decks, drafts and calibration are preserved. An attempted incompatible resume does not modify the saved file. Safely eject the SD card after updating.
 
 ### Handheld features and controls
 
@@ -73,7 +73,30 @@ This folder contains your match (`match.json`), custom decks and drafts (`decks.
 
 Use the **D-pad** to navigate, **A** to select, **B** for Hand from Actions or to go back elsewhere, **X** to inspect, and **Start** for the menu. Choose **Start → View both tables**, or cycle **Actions → Hand → Retirement discard pile → Log → Table** with **L/R**. During a match, **L/R** switches views and **Y** pauses/resumes AI. Deck creator and the illustrated guide show their own controls on screen.
 
-This remains a prototype. Version 0.1.16 includes the audited BP03/BP04 rules and AI fixes plus safe saved-match compatibility checks. The frozen engine matches desktop 4.1.2. Its ZIP passed integrity and source-hash verification, and all 13 UI tests passed. Physical installation and testing of this release on the handheld remain pending. The last installed handheld version was 0.1.15.
+This remains a prototype. Version 0.1.17 uses thick white tapped stripes with black outlines on Actions/Adventure and Both tables. Adventure Scene fills are gold for face up and purple for face down, independently of tapped status. Its engine remains desktop 4.1.2 with the audited BP03/BP04 fixes. All 13 UI tests passed; both screens were visually reviewed. Installed over USB OTG on December 4, 2026 with all 740 files verified and saves/settings preserved. Physical launch after this update has not been independently tested.
+
+## Switch homebrew — Version 0.3.6
+
+A separate, self-contained Switch homebrew edition using nx.js, with 704 cards, 26 built-in decks, a controller-operated deck creator, saved matches and local AI play. It uses the desktop 4.1.2 rules/AI snapshot. LAN/website play is not included; Switch 2 compatibility is untested.
+
+| Package | Download | Checksum |
+| --- | --- | --- |
+| Switch — ready-to-install SD ZIP | [Download Switch 0.3.6](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.6/MLP-Card-Game-Switch-0.3.6-SD.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.6/MLP-Card-Game-Switch-0.3.6-SD.zip.sha256.txt) |
+
+### Install or update on Switch
+
+1. Use a Switch already configured to run homebrew. Back up `/switch/mlp-card-game/userdata/` before updating; keep this folder intact.
+2. Extract the SD ZIP into the SD card root, merging its `switch` folder, or copy its contents using Sphaira USB file transfer.
+3. The executable is `/switch/mlp-card-game-0.3.6/mlp-card-game.nro`. Keep the accompanying instructions and notices beside it.
+4. End USB transfer and launch that NRO through Sphaira in full application mode, rather than Album applet mode.
+5. An existing HOME forwarder to an older version still points to the old path. Update the forwarder to the new NRO before removing the old version folder. Preserve the shared `userdata` folder.
+
+Use D-pad/left stick to select, **A** to choose, **B** to go back or open Hand from Actions, **X** for Card Details, **L/ZL** and **R/ZR** to switch views, **Y** to pause AI, and **Plus** for the match menu.
+
+Version 0.3.6 adds thick white tapped stripes with black outlines on Adventure and Both Players' Tables. Adventure Scenes use gold for face up and purple for face down, with all 15 normal Scene positions visible. BOOST/VERSUS labels stay at the lower-right of Adventure cards; choice instructions remain above the action list. Startup credits and the NRO author show **RyogaTwo**.
+
+All 28 automated checks passed. The SD ZIP matches the seven files installed and read back over USB MTP on December 4, 2026, with saves preserved. Physical launch of 0.3.6 after that transfer remains unconfirmed. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
+
 
 ## About the game
 
