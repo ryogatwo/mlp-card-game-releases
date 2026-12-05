@@ -97,7 +97,7 @@ Use D-pad/left stick to select, **A** to choose, **B** to go back or open Hand f
 
 Version 0.3.7 adds readable ability/result messages, phase steps and a Turn guide menu. It retains thick white tapped stripes with black outlines, gold/purple Scene face indicators, lower-right BOOST/VERSUS labels and the restored choice instructions. Startup credits and the NRO author show **RyogaTwo**.
 
-All 33 automated checks passed, and the packaged NRO was checked for its version, author, 704 card images and 10 font images. Physical installation and launch of 0.3.7 have not been performed. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
+All 33 automated checks passed, and the packaged NRO was checked for its version, author, 704 card images and 10 font images. Installed over USB MTP on December 4, 2026: all seven files read back and verified, all five saved-data files unchanged, and 0.3.6 removed after backup. Physical launch after transfer remains untested. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
 
 
 ## About the game
