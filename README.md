@@ -75,7 +75,7 @@ This folder contains your match (`match.json`), custom decks and drafts (`decks.
 
 Use the **D-pad** to navigate, **A** to select, **B** for Hand from Actions or to go back elsewhere, **X** to inspect, and **Start** for the menu. Choose **Start → View both tables**, or cycle **Actions → Hand → Retirement discard pile → Log → Table** with **L/R**. During a match, **L/R** switches views and **Y** pauses/resumes AI. Deck creator and the illustrated guide show their own controls on screen.
 
-This remains a prototype. Version 0.1.18 keeps thick white tapped stripes with black outlines on Actions/Adventure and Both tables, and gold/purple Scene face indicators. It adds readable ability/result messages and phase/first-turn help using desktop engine 4.1.3. All 18 session tests and 14 UI tests passed. Physical installation and launch of 0.1.18 have not been performed.
+This remains a prototype. Version 0.1.18 keeps thick white tapped stripes with black outlines on Actions/Adventure and Both tables, and gold/purple Scene face indicators. It adds readable ability/result messages and phase/first-turn help using desktop engine 4.1.3. All 18 session tests and 14 UI tests passed. Installed over USB OTG on December 4, 2026: all 740 package files verified, saves/settings and menu artwork unchanged. Physical launch after transfer remains untested.
 
 ## Switch homebrew — Version 0.3.7
 
