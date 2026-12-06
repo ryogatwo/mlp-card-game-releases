@@ -19,17 +19,17 @@ Both LAN players must use **4.1.3**. Online Play supports website and compatible
 
 [Release notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/v4.1.3) · [All releases](https://github.com/ryogatwo/mlp-card-game-releases/releases) · [Rules reference](RULES.md)
 
-## R36S handheld — Prototype 0.1.18
+## R36S handheld — Prototype 0.1.19
 
-New: readable ability/result messages, separate named discards, phase steps and a scrollable first-turn guide.
+New: the current Mac/web illustrated how-to, including Treats, Presents, Explore and first-turn exceptions, plus the full rules reference. Eight original-resolution diagrams are stored once and compressed losslessly. The ZIP grew by only about 5 KB.
 
 A separate handheld edition for **R36S RK3326, V12 Panel 0, running dArkOSRE-R36 10032026-r6**, with a 640×480 display. Other firmware and hardware variants are untested. R36S versions and release tags are independent of the Windows and macOS versions.
 
 | Package | Download | Checksum |
 | --- | --- | --- |
-| R36S — ready-to-install ZIP | [Download R36S 0.1.18](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.18/MLP-Card-Game-R36S-Prototype-0.1.18.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.18/MLP-Card-Game-R36S-Prototype-0.1.18.zip.sha256.txt) |
+| R36S — ready-to-install ZIP | [Download R36S 0.1.19](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.19/MLP-Card-Game-R36S-Prototype-0.1.19.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/r36s-v0.1.19/MLP-Card-Game-R36S-Prototype-0.1.19.zip.sha256.txt) |
 
-[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.18). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
+[Dedicated R36S release and notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/r36s-v0.1.19). Download the R36S ZIP above; GitHub's automatic “Source code” archives are not install packages.
 
 ### Install on the R36S
 
@@ -54,7 +54,7 @@ The ZIP includes the game runtime, artwork and illustrated rules. No internet co
 
 Before replacing files, back up **ports/mlp-r36s/userdata/** to your computer. Extract the new version into the same **ports** folder and overwrite the application files while preserving **userdata**. If your computer replaces whole folders instead of merging them, restore that backed-up **userdata** folder afterward.
 
-This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.18 preserves 0.1.16 and 0.1.17 matches. Upgrading from 0.1.15 or earlier requires a new match because the rules and AI changed. Custom decks, drafts and calibration are preserved. An attempted incompatible resume does not modify the saved file. Safely eject the SD card after updating.
+This folder contains your match (`match.json`), custom decks and drafts (`decks.json`), and controller calibration (`controls.json`). Version 0.1.19 preserves 0.1.16, 0.1.17 and 0.1.18 matches. Upgrading from 0.1.15 or earlier requires a new match because the rules and AI changed. Custom decks, drafts and calibration are preserved. An attempted incompatible resume does not modify the saved file. Safely eject the SD card after updating.
 
 ### Handheld features and controls
 
@@ -75,29 +75,33 @@ This folder contains your match (`match.json`), custom decks and drafts (`decks.
 
 Use the **D-pad** to navigate, **A** to select, **B** for Hand from Actions or to go back elsewhere, **X** to inspect, and **Start** for the menu. Choose **Start → View both tables**, or cycle **Actions → Hand → Retirement discard pile → Log → Table** with **L/R**. During a match, **L/R** switches views and **Y** pauses/resumes AI. Deck creator and the illustrated guide show their own controls on screen.
 
-This remains a prototype. Version 0.1.18 keeps thick white tapped stripes with black outlines on Actions/Adventure and Both tables, and gold/purple Scene face indicators. It adds readable ability/result messages and phase/first-turn help using desktop engine 4.1.3. All 18 session tests and 14 UI tests passed. Installed over USB OTG on December 4, 2026: all 740 package files verified, saves/settings and menu artwork unchanged. Physical launch after transfer remains untested.
+This remains a prototype. Version 0.1.19 retains readable ability/result messages, phase/first-turn help, white tapped stripes and gold/purple Scene face indicators. All 14 UI tests passed, including complete guide navigation and zoom/pan while pausing AI. Installed over USB OTG with all 740 package files verified and saves/settings and menu artwork unchanged. Physical launch after transfer remains untested.
 
-## Switch homebrew — Version 0.3.7
+Guide controls: **A** read, **X** diagram, **L/R** topic or diagram, **A/Y** zoom, **D-pad** pan, **B** back, **Start** menu. The current how-to appears first; full rules topics are marked **Ref**. Hope Starchild and community contributors are credited under CC BY-SA 4.0.
+
+## Switch homebrew — Version 0.3.8
 
 A separate, self-contained Switch homebrew edition using nx.js, with 704 cards, 26 built-in decks, a controller-operated deck creator, saved matches and local AI play. It uses the desktop 4.1.3 rules/AI snapshot. LAN/website play is not included; Switch 2 compatibility is untested.
 
 | Package | Download | Checksum |
 | --- | --- | --- |
-| Switch — ready-to-install SD ZIP | [Download Switch 0.3.7](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.7/MLP-Card-Game-Switch-0.3.7-SD.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.7/MLP-Card-Game-Switch-0.3.7-SD.zip.sha256.txt) |
+| Switch — ready-to-install SD ZIP | [Download Switch 0.3.8](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.8/MLP-Card-Game-Switch-0.3.8-SD.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/switch-v0.3.8/MLP-Card-Game-Switch-0.3.8-SD.zip.sha256.txt) |
 
 ### Install or update on Switch
 
 1. Use a Switch already configured to run homebrew. Back up `/switch/mlp-card-game/userdata/` before updating; keep this folder intact.
 2. Extract the SD ZIP into the SD card root, merging its `switch` folder, or copy its contents using Sphaira USB file transfer.
-3. The executable is `/switch/mlp-card-game-0.3.7/mlp-card-game.nro`. Keep the accompanying instructions and notices beside it.
+3. The executable is `/switch/mlp-card-game-0.3.8/mlp-card-game.nro`. Keep the accompanying instructions and notices beside it.
 4. End USB transfer and launch that NRO through Sphaira in full application mode, rather than Album applet mode.
 5. An existing HOME forwarder to an older version still points to the old path. Update the forwarder to the new NRO before removing the old version folder. Preserve the shared `userdata` folder.
 
 Use D-pad/left stick to select, **A** to choose, **B** to go back or open Hand from Actions, **X** for Card Details, **L/ZL** and **R/ZR** to switch views, **Y** to pause AI, and **Plus** for the match menu.
 
-Version 0.3.7 adds readable ability/result messages, phase steps and a Turn guide menu. It retains thick white tapped stripes with black outlines, gold/purple Scene face indicators, lower-right BOOST/VERSUS labels and the restored choice instructions. Startup credits and the NRO author show **RyogaTwo**.
+Version 0.3.8 adds the current Mac/web illustrated how-to and full rules reference with eight lossless, original-resolution diagrams. The guide totals about 1.6 MB; the SD ZIP grew about 1.35 MB. No browser, network access or full wiki is needed. Saves and decks from 0.3.7 remain compatible. Startup credits and NRO author show **RyogaTwo**.
 
-All 33 automated checks passed, and the packaged NRO was checked for its version, author, 704 card images and 10 font images. Installed over USB MTP on December 4, 2026: all seven files read back and verified, all five saved-data files unchanged, and 0.3.6 removed after backup. Physical launch after transfer remains untested. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
+Guide controls: **A** read, **X** diagram, **L/R** topic or diagram, **A/Y** zoom, **D-pad** pan, **B** text/back, **Minus** contents and **Plus** menu. AI pauses while reading. Credits and CC BY-SA 4.0 are included.
+
+All 36 automated checks passed. The packaged NRO was verified for its version, author, 704 card images, 10 font images and eight guide diagrams. Installed over USB MTP with all seven files read back and verified, all five saved-data files unchanged, and 0.3.7 removed after backup. Physical launch after transfer remains untested. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
 
 
 ## About the game
