@@ -104,6 +104,19 @@ Guide controls: **A** read, **X** diagram, **L/R** topic or diagram, **A/Y** zoo
 All 36 automated checks passed. The packaged NRO was verified for its version, author, 704 card images, 10 font images and eight guide diagrams. Installed over USB MTP with all seven files read back and verified, all five saved-data files unchanged, and 0.3.7 removed after backup. Physical launch after transfer remains untested. Download the SD ZIP above; automatic GitHub source archives are not installation packages.
 
 
+## Nintendo DS homebrew — Prototype 0.1.0
+
+A separate dual-screen DS / DS Lite homebrew edition with the shared rules and AI, 704 cards, 26 built-in decks, a deck workshop, saved matches, ability messages and the illustrated guide. Both tables and selected-card artwork appear on the top display; actions and choices use the touchscreen. This prototype has its own version and save folder. It does not include wireless multiplayer.
+
+| Package | Download | Checksum |
+| --- | --- | --- |
+| DS — ROM, instructions and credits ZIP | [Download DS 0.1.0](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/nds-v0.1.0/MLP-Card-Game-DS-0.1.0.zip) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/nds-v0.1.0/MLP-Card-Game-DS-0.1.0.zip.sha256.txt) |
+| DS — standalone homebrew ROM | [Download .nds](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/nds-v0.1.0/mlp-card-game-ds-0.1.0.nds) | [SHA-256](https://github.com/ryogatwo/mlp-card-game-releases/releases/download/nds-v0.1.0/mlp-card-game-ds-0.1.0.nds.sha256.txt) |
+
+Extract the ZIP and copy the `.nds` file to your homebrew-capable DS flashcart, or the SD card used by an existing TWiLight Menu++ setup. All artwork and guide content are embedded. Writable DLDI/FAT access is required for saving; preserve `/mlp-nds/` when updating. D-pad selects, A confirms, B opens Hand/goes back, X opens Card Details, L/R switches views, Y pauses AI and Start opens the menu. Tap a row to select and tap it again to confirm.
+
+Passed 26 complete original-DS emulator matches and save, touchscreen, deck and guide checks. **Physical DS, DSi and flashcart testing is still needed.** [DS instructions and credits](nds/README.md) · [DS release notes](https://github.com/ryogatwo/mlp-card-game-releases/releases/tag/nds-v0.1.0). Download the ZIP or ROM above; GitHub's automatic source archives are not the game.
+
 ## About the game
 
 An unofficial, personal-use implementation of KAYOU's My Little Pony Trading Card Game using the six North American Friendships Begin starter decks and four booster pools:
