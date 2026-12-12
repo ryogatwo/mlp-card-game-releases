@@ -1,23 +1,27 @@
-# MLP Card Game — Nintendo DS homebrew 0.1.0
+# MLP Card Game — Nintendo DS homebrew 0.1.2
 
 Designed by **RyogaTwo**. Unofficial personal-play companion. Not for sale.
+
+Version 0.1.2 aligns the Actions/Hand/Both Tables controls and layouts with R36S/Switch. B and view controls work during ability messages, and browsing pauses the AI. Existing 0.1.0 and 0.1.1 saves remain compatible.
 
 This separate DS prototype uses the R36S/Switch rules and AI, including Nightmare Night and Hearth's Warming Eve. It includes 704 card records, 26 built-in decks, human-versus-computer play, AI-versus-AI, custom deck creation/saving, match resume, ability messages, the first-turn guide, retirement inspection, and the illustrated rules guide. Windows, Mac, R36S and Switch builds are unchanged.
 
 ## Install
 
-1. Extract the release ZIP. Copy `mlp-card-game-ds-0.1.0.nds` onto your DS homebrew flashcart's microSD card, or the SD card used by your existing TWiLight Menu++ installation.
+1. Extract the release ZIP. Copy `mlp-card-game-ds-0.1.2.nds` onto your DS homebrew flashcart's microSD card, or the SD card used by your existing TWiLight Menu++ installation.
 2. Launch the ROM from your homebrew menu. All cards and guide images are inside the ROM; there is no separate asset folder to copy.
 3. Check that the startup screen says **SD saves available**. A loader with working DLDI/FAT access is needed for persistent saves. Without writable storage, matches still run but saves do not persist.
 
-Target: original DS / DS Lite (4 MB RAM), with extra heap available in DSi mode. The ROM has been tested in an original-DS emulator; physical flashcart and DSi compatibility still need hardware testing. This is DS homebrew, not a retail cartridge image, and no Nintendo BIOS or firmware is included.
+Target: original DS / DS Lite (4 MB RAM), with extra heap available in DSi mode. The user confirmed that 0.1.0 boots and plays on their DS flashcart. The new 0.1.2 graphical layout has been tested in an original-DS emulator; this updated build and DSi mode still need hardware testing. This is DS homebrew, not a retail cartridge image, and no Nintendo BIOS or firmware is included.
 
 ## Two screens
 
-- **Top:** both players' tables, active player, Main Character names, Story stage and deck/hand/retirement counts, plus selected-card preview. Card Details shows larger artwork. Guide illustrations can be zoomed and panned here.
-- **Touch screen:** legal actions and pending choices, your hand, retirement/discard piles, match log, table-card inspection, deck workshop and guide text.
+- **Actions:** the top screen shows both players' Adventure rows with card names, Inspiration, attachments, Scene readiness, deck counters and phase steps. The bottom screen shows the legal-action list, selected-card preview, or readable ability information.
+- **Hand, Retirement and Log:** full lists use the bottom screen; both Adventure rows stay visible above. Hand identifies the player's Main Character and shows card-type letters and costs.
+- **Both Tables:** the top screen shows the opponent's complete field; the bottom shows yours. This includes Story/Plan cards, the Main Character at its stage, Adventure cards, retirement, deck stacks and Scenes. D-pad selects cards from either field; A/X inspects them.
+- **Card Details and Illustrated Guide:** larger artwork/diagrams use the top screen; readable text and scrolling use the bottom.
 
-`MD`, `SD`, `H`, `R` mean Main Deck, Scene Deck, Hand and Retirement. Scene markers `U` / `D` mean face up / face down; `*` means tapped. Lane markers include inspiration (`i`), Treat tokens, attached Items (`+I`) and Presents (`P`). Select a table card and open Card Details for its full ability and attached Item text.
+`MD`, `SD`, `H`, `R` mean Main Deck, Scene Deck, Hand and Retirement. Gold Scenes are face up; purple Scenes are face down. A thick white stripe with a black outline means tapped, independently of face orientation. Purple `Inspo` values show Inspiration; `T`, `I` and `P` mark Treats, attached Items and Present counts. Attached Items also have small artwork overlays. Gold BOOST and blue VS outlines identify the two cards involved in an Inspiration Boost. Select a table card and open Card Details for its full ability and attached Item text.
 
 ## Controls
 
@@ -25,17 +29,18 @@ Target: original DS / DS Lite (4 MB RAM), with extra heap available in DSi mode.
 | --- | --- |
 | D-pad up/down | Select a row; scroll long text |
 | D-pad left/right | Move one page in lists |
-| A | Confirm the selected action or choice |
-| B | Open your hand during a match; go back in menus |
+| A | Play/confirm in Actions; inspect a selected card or log entry in other views |
+| B | Actions → Hand; other match views → Actions; close Details / go back in menus |
 | X | Open/close Card Details; read a full log entry |
 | Y | Pause/resume AI while on the match screen |
 | L / R | Actions, Hand, Retirement, Match Log and Both Tables tabs |
+| Select | Open Match Log, including during ability messages |
 | Start | Main menu / continue match |
 | Touch | Tap a list row to select; tap it again to confirm |
 
-The lower footer also accepts a tap on its left half for A and right half for B. Buttons remain useful for text scrolling and guide navigation. Holding A does not repeatedly play cards.
+Tap a list row to select, then tap it again to confirm. In Both Tables, tap one of your cards to select it, then tap again or press A/X to inspect; use D-pad to select the opponent's cards. Tapping Retirement opens the discard list. The bottom match footer has A, B, X and Select touch zones from left to right; menus retain their A/B footer. Holding A does not repeatedly play cards.
 
-Ability messages pause the computer for at least two seconds per entry. Up/down scrolls long messages. The complete messages remain in Match Log. Open **Current turn guide** from the menu during a match for the current phase and first-turn restrictions. The DS processor can take a moment to resolve a complicated play; wait for its next prompt before pressing again.
+Ability messages pause the computer for at least two visible seconds per entry; A/X can then move to the next entry. B, L/R, Select and Y remain available while messages are displayed. The AI and queued message timer pause while browsing Hand, Tables, Log or Details. Up/down scrolls long messages. The complete messages remain in Match Log. Open **Current turn guide** from the menu during a match for the current phase and first-turn restrictions. The DS processor can take a moment to resolve a complicated play; wait for its next prompt before pressing again.
 
 In the guide, L/R changes topic, X opens its diagram, A zooms in, Y zooms out, D-pad pans, L/R changes diagram and B/X returns to the text. All 55 topics and eight credited illustrations work offline.
 
